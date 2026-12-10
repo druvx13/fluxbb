@@ -1,0 +1,132 @@
+/*
+	Styles for the enhanced code boxes and the extended BBCode tags
+	(tables, video, YouTube, audio) shipped with this package.
+
+	Part of FluxBB by Visman.
+	Copyright (C) 2026 FluxBB by Visman contributors
+	License: http://www.gnu.org/licenses/gpl.html GPL version 2 or higher
+
+	Colours are deliberately translucent greys so the bar blends with both
+	light and dark themes; the code colours themselves come from the
+	highlight.js theme (style/hljs-theme.css).
+*/
+
+/* Code boxes: the whole block (bar + code area, full width) shares the
+   white background of the highlight.js theme. The theme itself only
+   paints the <code> element, which ends with the last code line —
+   without this rule the box would be white only where the code text
+   stretches, and theme-coloured elsewhere. */
+.pun .codebox,
+#punhelp .codebox {
+	background-color: #fff;
+	color: #24292e;
+}
+
+/* The theme's own text colours only apply to highlighted code; without
+   JavaScript the theme text colour would otherwise stay light on the
+   white box in dark styles. */
+.pun .codebox pre code,
+#punhelp .codebox code {
+	color: #24292e;
+}
+
+/* Header bar inside .codebox: language label + copy button */
+.codebox-bar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 2px 8px;
+	margin: 0;
+	font-size: 0.85em;
+	font-weight: bold;
+	line-height: 1.6em;
+	border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+	background: rgba(127, 127, 127, 0.08);
+}
+
+.codebox-lang {
+	font-size: 0.9em;
+	opacity: 0.7;
+	letter-spacing: 0.04em;
+}
+
+.codebox-copy {
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	padding: 1px 7px;
+	margin: 0;
+	font: inherit;
+	font-weight: normal;
+	color: inherit;
+	background: transparent;
+	border: 1px solid rgba(127, 127, 127, 0.45);
+	border-radius: 3px;
+	cursor: pointer;
+	line-height: 1.5em;
+}
+
+.codebox-copy:hover,
+.codebox-copy:focus {
+	background: rgba(127, 127, 127, 0.15);
+}
+
+.codebox-copy.copied {
+	border-color: #2c962c;
+	color: #2c962c;
+}
+
+/* highlight.js theme applies code colours via .hljs (style/hljs-theme.css) */
+
+/* BBCode tables ([table], [tr], [td], [th]) */
+table.bbtable {
+	border-collapse: collapse;
+	margin: 0.5em 1em;
+	max-width: 100%;
+}
+
+table.bbtable th,
+table.bbtable td {
+	border: 1px solid rgba(127, 127, 127, 0.45);
+	padding: 4px 8px;
+	text-align: left;
+	vertical-align: top;
+}
+
+table.bbtable th {
+	background: rgba(127, 127, 127, 0.12);
+	font-weight: bold;
+}
+
+table.bbtable tbody tr:nth-child(even) {
+	background: rgba(127, 127, 127, 0.05);
+}
+
+/* BBCode media ([video], [audio], [youtube]) */
+video.bbvideo {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin: 0.5em 1em;
+}
+
+iframe.bbyoutube {
+	display: block;
+	width: 560px;
+	max-width: calc(100% - 2em);
+	aspect-ratio: 16 / 9;
+	margin: 0.5em 1em;
+	border: 0;
+}
+
+audio.bbaudio {
+	display: block;
+	width: 300px;
+	max-width: calc(100% - 2em);
+	margin: 0.5em 1em;
+}
+
+/* [mark] */
+mark.bbmark {
+	padding: 0 2px;
+}
