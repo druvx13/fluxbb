@@ -1,7 +1,9 @@
 # CHANGELOG
 
-All notable changes to FluxBB by Visman in this release. Base: upstream
-master @ `3f1734f` ("Add escape").
+Changes recorded for the druvx13-maintained FluxBB fork. The source notes
+an upstream starting point at `3f1734f` ("Add escape"); this is historical
+lineage only and does not imply current parity with that codebase.
+Project repository: <https://github.com/druvx13/fluxbb>.
 
 ## [Unreleased] — host-safe uploads, PHP 8.1–8.4, security hardening
 

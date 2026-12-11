@@ -1,6 +1,6 @@
 # Architecture
 
-FluxBB by Visman is a classic PHP page-oriented forum. Individual PHP scripts handle web routes; `include/common.php` is the shared application bootstrap and database/session boundary. The design has no framework container, controller router, package manager, or service process.
+The druvx13 FluxBB fork is a classic PHP page-oriented forum. Individual PHP scripts handle web routes; `include/common.php` is the shared application bootstrap and database/session boundary. The design has no framework container, controller router, package manager, or service process.
 
 ## Contents
 

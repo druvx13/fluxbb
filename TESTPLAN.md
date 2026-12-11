@@ -1,4 +1,6 @@
-# TESTPLAN.md — FluxBB by Visman (host-safe uploads release)
+# TESTPLAN.md — druvx13 FluxBB fork (host-safe uploads release)
+
+Project repository: <https://github.com/druvx13/fluxbb>.
 
 Test plan structure follows IEEE 829 (Test Plan Identifier, Introduction,
 Test Items, Features to be Tested / Not Tested, Approach, Pass/Fail
@@ -7,7 +9,7 @@ Criteria, Test Matrix, Environmental Needs, Results).
 ## 1. Test Plan Identifier
 
 `FBV-UP-HARDEN-2026-12` — uploads/file-access host-crash fix, security
-hardening and PHP 8.1–8.4 modernization of FluxBB by Visman
+hardening and PHP 8.1–8.4 modernization of the druvx13 FluxBB fork
 (upstream master @ `3f1734f`).
 
 ## 2. Introduction

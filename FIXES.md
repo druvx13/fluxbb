@@ -1,8 +1,11 @@
-# FIXES.md — FluxBB by Visman: uploads host-crash fix, modernization & hardening
+# FIXES.md — druvx13 FluxBB fork: uploads, modernization & hardening
 
-This document lists every change made to the FluxBB by Visman codebase
-(upstream master @ `3f1734f`, "Add escape") for this delivery, grouped by
-area, with before/after snippets for the important changes. The forum's
+This document records changes made in the substantially modified
+druvx13/fluxbb codebase (repository:
+<https://github.com/druvx13/fluxbb>). The upstream revision
+`3f1734f` ("Add escape") is a historical starting point only; this fork
+has since diverged substantially. This document groups changes for that
+delivery by area, with before/after snippets for important changes. The forum's
 public behaviour, features and URLs are unchanged by default; the two
 optional settings (private upload storage, CSP override) are opt-in.
 

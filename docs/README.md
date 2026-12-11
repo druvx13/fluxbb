@@ -1,6 +1,6 @@
 # Documentation index
 
-This index links the operator, maintainer, and contributor guides for FluxBB by Visman. Documentation reflects the checked-in source at the time of writing; where source artifacts or runtime evidence are absent, that limitation is called out rather than inferred.
+This index links the operator, maintainer, and contributor guides for the druvx13-maintained FluxBB fork. The canonical source repository is [druvx13/fluxbb](https://github.com/druvx13/fluxbb). Documentation reflects the checked-in source at the time of writing; where source artifacts or runtime evidence are absent, that limitation is called out rather than inferred.
 
 ## Start here
 

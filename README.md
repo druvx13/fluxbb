@@ -1,6 +1,6 @@
-# FluxBB by Visman
+# FluxBB — druvx13 fork
 
-FluxBB by Visman is a PHP web forum based on FluxBB 1.5. It provides public discussion boards, accounts and group permissions, moderation and administration, private messages, polls, search, attachments, and RSS/Atom syndication. The checked-in application is a deployable PHP tree rather than a Composer-managed package; the installer creates the runtime configuration and database schema. See [`docs/README.md`](docs/README.md) for the documentation index and [`docs/REPOSITORY_ANALYSIS.md`](docs/REPOSITORY_ANALYSIS.md) for the repository map.
+This is the substantially modified `druvx13/fluxbb` fork of FluxBB 1.5. It provides public discussion boards, accounts and group permissions, moderation and administration, private messages, polls, search, attachments, and RSS/Atom syndication. The checked-in application is a deployable PHP tree rather than a Composer-managed package; the installer creates the runtime configuration and database schema. Development for this fork is tracked in the [druvx13/fluxbb repository](https://github.com/druvx13/fluxbb). See [`docs/README.md`](docs/README.md) for the documentation index and [`docs/REPOSITORY_ANALYSIS.md`](docs/REPOSITORY_ANALYSIS.md) for the repository map.
 
 ## Requirements
 

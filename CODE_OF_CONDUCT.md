@@ -1,6 +1,6 @@
 # Code of Conduct
 
-The FluxBB by Visman project welcomes participation from people with different backgrounds and experience. Everyone taking part in project discussions or contributions is expected to help keep them respectful, constructive, and focused on the work.
+The druvx13-maintained FluxBB project welcomes participation from people with different backgrounds and experience. Everyone taking part in project discussions or contributions is expected to help keep them respectful, constructive, and focused on the work.
 
 ## Expected behavior
 

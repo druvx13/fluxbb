@@ -1,6 +1,6 @@
 # Installation
 
-This guide covers a fresh installation and an upgrade of the checked-in FluxBB by Visman tree. Installation is performed in a browser by `install.php`; there is no package-manager install command or schema CLI.
+This guide covers a fresh installation and an upgrade of the checked-in druvx13 FluxBB fork. Installation is performed in a browser by `install.php`; there is no package-manager install command or schema CLI.
 
 ## Requirements
 
