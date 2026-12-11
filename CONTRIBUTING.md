@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions should preserve the behavior of the existing FluxBB by Visman installation and should include enough evidence for another maintainer to review the change. The repository contains no formal branch, commit-message, CLA, or code-review policy; the workflow below is a practical baseline, not an existing project mandate.
+Contributions should preserve the behavior of the druvx13-maintained FluxBB fork and should include enough evidence for another maintainer to review the change. The [canonical repository](https://github.com/druvx13/fluxbb) contains no formal branch, commit-message, CLA, or code-review policy; the workflow below is a practical baseline, not an existing project mandate.
 
 ## Before making a change
 

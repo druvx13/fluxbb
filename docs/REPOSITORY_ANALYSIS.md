@@ -101,6 +101,6 @@ No automated test runner, test directory, scripts directory, or CI workflow is c
 
 ## Purpose and history
 
-The repository is a distributable, self-hosted web forum fork, built for forum administrators and users, with an admin plugin system and traditional shared-host installation. Features evidenced in the source include registration, login, forum/topic/post flows, moderation, search, messaging, polls, file uploads, styles, translations, and feed output.
+The repository is the substantially modified druvx13-maintained FluxBB fork ([source repository](https://github.com/druvx13/fluxbb)), built for forum administrators and users, with an admin plugin system and traditional shared-host installation. Historical upstream references record lineage only and should not be read as a claim of current code parity. Features evidenced in the source include registration, login, forum/topic/post flows, moderation, search, messaging, polls, file uploads, styles, translations, and feed output.
 
 The available Git history contains one commit, `57302c8` (`Initial commit`, 2026-12-10, attributed to `druvx13`), one branch (`main`, with `origin/main`), and no tags. No deeper history, release tags, contributor roster, or reliable change chronology can be inferred from this checkout. `CHANGELOG.md` names an upstream base revision `3f1734f`; that upstream reference is a changelog statement, not a local commit in the one-commit history.
