@@ -73,6 +73,48 @@ FluxBB.upload = (function (doc, win) {
 		return input;
 	}
 
+	function parseJsonResponse(data) {
+		var text = data.replace(/^\s+/, ''),
+			depth = 0,
+			inString = false,
+			escaped = false;
+
+		for (var i = 0; i < text.length; ++i) {
+			var character = text.charAt(i);
+
+			if (inString) {
+				if (escaped) {
+					escaped = false;
+				} else if ('\\' === character) {
+					escaped = true;
+				} else if ('"' === character) {
+					inString = false;
+				}
+				continue;
+			}
+
+			if ('"' === character) {
+				inString = true;
+			} else if ('{' === character || '[' === character) {
+				++depth;
+			} else if ('}' === character || ']' === character) {
+				--depth;
+				if (0 === depth) {
+					var response = JSON.parse(text.substring(0, i + 1)),
+						extra = text.substring(i + 1).replace(/^\s+|\s+$/g, '');
+
+					if (extra && win.console && typeof win.console.warn === 'function') {
+						win.console.warn('Upload response included extra output after its JSON payload:', extra.substring(0, 256));
+					}
+
+					return response;
+				}
+			}
+		}
+
+		return JSON.parse(data);
+	}
+
 	function initLoader() {
 		var style = doc.createElement('link'),
 			head = doc.querySelector('head');
@@ -119,7 +161,7 @@ FluxBB.upload = (function (doc, win) {
 					var data = xhr.responseText;
 					if (typeof data === 'string') {
 						try {
-							data = JSON.parse(data);
+							data = parseJsonResponse(data);
 						} catch (e) {
 							errorHandler && errorHandler(0, e.message);
 							return;
